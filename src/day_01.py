@@ -15,7 +15,7 @@ print(
             3,
             counter,
             key=counter.get,
-        )
+        ),
     )
 )
 
@@ -26,6 +26,6 @@ print(
             3,
             counter,
             key=counter.get,
-        )
+        ),
     )
 )
